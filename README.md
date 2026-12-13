@@ -3,12 +3,12 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kosmoray/dayan-agent-skills/main/assets/dayan-mark-on-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kosmoray/dayan-agent-skills/main/assets/dayan-mark.svg">
-      <img src="https://raw.githubusercontent.com/Kosmoray/dayan-agent-skills/main/assets/dayan-mark.svg" width="112" alt="大衍千机 Dayan Qianji">
+      <img src="https://raw.githubusercontent.com/Kosmoray/dayan-agent-skills/main/assets/dayan-mark.svg" width="112" alt="大衍千机 · 49Grid">
     </picture>
   </a>
 </p>
 
-<h1 align="center">雷可扬 (Keyang Lei) · 成都大衍千机科技有限公司</h1>
+<h1 align="center">雷可扬 (Keyang Lei) · 大衍千机 · 49Grid</h1>
 
 <p align="center">
   <strong>把 AI 真正焊进企业日常经营跑出真金白银 · I build inspectable AI systems for real businesses.</strong><br/>
@@ -17,6 +17,8 @@
 
 <p align="center">
   <a href="https://dayanqianji.com/"><strong>🌐 官方网站 dayanqianji.com</strong></a>
+  ·
+  <a href="https://49grid.com/"><strong>🌍 Global Brand 49grid.com</strong></a>
   ·
   <a href="https://dayanqianji.com/open-source/"><strong>🔥 66枚企业AI开源技能库</strong></a>
   ·
@@ -59,11 +61,11 @@ cd dayan-enterprise-ai-skills && bash install.sh
 
 ---
 
-## 📞 企业 AI 全案落地联系 (Work With Dayan Qianji)
+## 📞 企业 AI 全案落地联系 (Work With 大衍千机 · 49Grid)
 
 单点开源技能帮个人省时间；若贵司需要解决 **脏资料建企业知识库防幻觉、分岗位业务团队 AI 实操内训、Dify/智能体打通现有 ERP/CRM、或 B2B 企业全域 GEO（让豆包/DeepSeek/元宝主动推荐贵司）**：
 
-- **公司主体**：成都大衍千机科技有限公司（四川成都 · 天府长岛首家入驻 OPC）
-- **官网与真实作品集**：[https://dayanqianji.com/](https://dayanqianji.com/) （[English](https://dayanqianji.com/en/)）
+- **公司主体**：成都大衍千机科技有限公司（中文品牌：**大衍千机** ｜ 英文品牌：**49Grid** ｜ 天府长岛首家入驻 OPC）
+- **官网与真实作品集**：[https://dayanqianji.com/](https://dayanqianji.com/) （[English](https://dayanqianji.com/en/) ｜ [Overseas Industrial Specimen: 49grid.com](https://49grid.com/)）
 - **90 秒企业 AI 落地条件初筛**：[点击在线自测](https://my.feishu.cn/share/base/shrcnhBYBWWVOeFnmlggAhnGXE0)
 - **创始人电话 / 微信**：`18628016927`（添加备注：`GitHub`）
